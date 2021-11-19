@@ -1,0 +1,3 @@
+Welcome to the helios_raumbuch wiki!
+
+Dieses Projekt wurde im Rahmen eines Sprints erstellt und ist in der Beta Version.
